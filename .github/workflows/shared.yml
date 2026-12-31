@@ -15,5 +15,5 @@ jobs:
       - name: Execute Shared Library
         run: |
           echo "Shared Library Version: ${{ inputs.tag }}"
-          echo "Hello from Shared Library V3"
-          echo "YOU ARE IN USING V3"
+          echo "Hello from Shared Library V2"
+          echo "Additional functionality in V2"
